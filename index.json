@@ -1,6 +1,6 @@
 {
   "indexVersion": 1,
-  "generatedAt": "2026-11-27T16:00:45.171Z",
+  "generatedAt": "2026-12-10T21:53:00.562Z",
   "entries": {
     "curated:aries-mod": {
       "version": "3.2.172",
@@ -15,10 +15,10 @@
       "scriptHash": "fnv1a-2db7de1f"
     },
     "curated:qpm-gr": {
-      "version": "3.3.68",
-      "scriptUrl": "https://raw.githubusercontent.com/ryandt2305-cpu/QPM-GR/90190f6cdb09864b7f15b600b6dbfd36a0c04a3e/dist/QPM.user.js",
-      "sourceCommitOrTag": "90190f6cdb09864b7f15b600b6dbfd36a0c04a3e",
-      "scriptHash": "fnv1a-4de57baf"
+      "version": "3.3.69",
+      "scriptUrl": "https://raw.githubusercontent.com/ryandt2305-cpu/QPM-GR/41e521b186a314c1818163e29c63c7e3aa4112d0/dist/QPM.user.js",
+      "sourceCommitOrTag": "41e521b186a314c1818163e29c63c7e3aa4112d0",
+      "scriptHash": "fnv1a-80302a0f"
     }
   }
 }
